@@ -25,7 +25,7 @@ The agenda of the December Edition of the SAP BTP Platform Automation Roundtable
 - Q+A
 
 
-The slides of the presentation can be found on [GitHub](https://github.com/SAP-samples/btp-platform-automation-roundtable/blob/main/slides/20261208/20261208-roundtable.pdf).
+The slides of the presentation can be found on [GitHub](https://github.com/btp-automation-scenarios/btp-platform-automation-roundtable/blob/main/slides/20261208/2026-12-08-Roundtable-Slides.pdf).
 
 ## 🎥 Recording
 
