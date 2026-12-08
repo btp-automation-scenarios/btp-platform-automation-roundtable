@@ -10,23 +10,25 @@ tags:
 
 # 2026-12-08 Roundtable #5
 
-This edition of the SAP BTP Platform Automation Roundtable takes place on December 08, 2026.
-
-Registration will soon be possible via the Registration Page
+This edition of the SAP BTP Platform Automation Roundtable took place on December 08, 2026.
 
 ## 📋 Agenda and Slides
+
+The agenda of the December Edition of the SAP BTP Platform Automation Roundtable was:
 
 - What’s New since July
 - Demos
    - Scripting and Automation Preview in the SAP BTP Cockpit
-   - btp CLI: wait and query
+   - btp CLI: wait
    - Infrastructure-as-Code Specification Toolkit for SAP Business AI Platform
 - Outlook to 2027
 - Q+A
 
 
-Slides will be available after session.
+The slides of the presentation can be found on [GitHub](https://github.com/SAP-samples/btp-platform-automation-roundtable/blob/main/slides/20261208/20261208-roundtable.pdf).
 
 ## 🎥 Recording
 
-Available after session.
+The recording is available on YouTube:
+
+[2026-12-08 Roundtable #5](https://youtu.be/x4K34VbvBBU)
