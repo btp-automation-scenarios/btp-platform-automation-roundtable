@@ -19,10 +19,11 @@ If you have further questions or feedback that you couldn’t address during the
 - [2026-03-24 Roundtable #2](./20260324-rountable.md)
 - [2026-05-12 Roundtable #3](./20260512-rountable.md)
 - [2026-07-07 Roundtable #4](./20260707-rountable.md)
+- [2026-12-08 Roundtable #5](./20261208-rountable.md)
 
 ## Upcoming Session
 
-- [2026-12-08 Roundtable #5](./20261208-rountable.md)
+- [2027-02-xx Roundtable #6](./202702xx-rountable.md)
 
 ## Playlist of Recordings
 
